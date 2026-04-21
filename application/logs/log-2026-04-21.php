@@ -3481,3 +3481,2671 @@ DEBUG - 2026-04-21 14:00:07 --> Session class already loaded. Second attempt ign
 INFO - 2026-04-21 14:00:07 --> Model "Communication_model" initialized
 DEBUG - 2026-04-21 14:00:07 --> Session class already loaded. Second attempt ignored.
 INFO - 2026-04-21 14:00:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:01:07 --> Config Class Initialized
+INFO - 2026-04-21 14:01:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:01:07 --> Config Class Initialized
+INFO - 2026-04-21 14:01:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:01:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:01:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:01:07 --> Config Class Initialized
+INFO - 2026-04-21 14:01:07 --> URI Class Initialized
+INFO - 2026-04-21 14:01:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:01:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:01:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:01:07 --> Router Class Initialized
+INFO - 2026-04-21 14:01:07 --> URI Class Initialized
+INFO - 2026-04-21 14:01:07 --> Output Class Initialized
+INFO - 2026-04-21 14:01:07 --> Router Class Initialized
+DEBUG - 2026-04-21 14:01:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:01:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:01:07 --> Security Class Initialized
+INFO - 2026-04-21 14:01:07 --> URI Class Initialized
+INFO - 2026-04-21 14:01:07 --> Output Class Initialized
+DEBUG - 2026-04-21 14:01:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:01:07 --> Input Class Initialized
+INFO - 2026-04-21 14:01:07 --> Router Class Initialized
+INFO - 2026-04-21 14:01:07 --> Security Class Initialized
+INFO - 2026-04-21 14:01:07 --> Language Class Initialized
+DEBUG - 2026-04-21 14:01:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:01:07 --> Input Class Initialized
+INFO - 2026-04-21 14:01:07 --> Output Class Initialized
+INFO - 2026-04-21 14:01:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:01:07 --> Language Class Initialized
+INFO - 2026-04-21 14:01:07 --> Security Class Initialized
+INFO - 2026-04-21 14:01:07 --> Helper loaded: url_helper
+DEBUG - 2026-04-21 14:01:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:01:07 --> Input Class Initialized
+INFO - 2026-04-21 14:01:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:01:07 --> Language Class Initialized
+INFO - 2026-04-21 14:01:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:01:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:01:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:01:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:01:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:01:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:01:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:01:07 --> Email Class Initialized
+INFO - 2026-04-21 14:01:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:01:07 --> Email Class Initialized
+INFO - 2026-04-21 14:01:07 --> Email Class Initialized
+INFO - 2026-04-21 14:01:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:01:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:01:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:01:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:01:07 --> Total execution time: 0.0767
+INFO - 2026-04-21 14:01:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:01:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:01:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:01:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:01:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:01:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:01:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:01:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:01:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:01:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:01:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:01:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:02:07 --> Config Class Initialized
+INFO - 2026-04-21 14:02:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:02:07 --> Config Class Initialized
+DEBUG - 2026-04-21 14:02:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:02:07 --> Config Class Initialized
+INFO - 2026-04-21 14:02:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:02:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:02:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:02:07 --> URI Class Initialized
+INFO - 2026-04-21 14:02:07 --> Router Class Initialized
+DEBUG - 2026-04-21 14:02:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:02:07 --> Utf8 Class Initialized
+DEBUG - 2026-04-21 14:02:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:02:07 --> Output Class Initialized
+INFO - 2026-04-21 14:02:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:02:07 --> URI Class Initialized
+INFO - 2026-04-21 14:02:07 --> Security Class Initialized
+INFO - 2026-04-21 14:02:07 --> URI Class Initialized
+INFO - 2026-04-21 14:02:07 --> Router Class Initialized
+DEBUG - 2026-04-21 14:02:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:02:07 --> Input Class Initialized
+INFO - 2026-04-21 14:02:07 --> Router Class Initialized
+INFO - 2026-04-21 14:02:07 --> Language Class Initialized
+INFO - 2026-04-21 14:02:07 --> Output Class Initialized
+INFO - 2026-04-21 14:02:07 --> Output Class Initialized
+INFO - 2026-04-21 14:02:07 --> Security Class Initialized
+INFO - 2026-04-21 14:02:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:02:07 --> Helper loaded: url_helper
+DEBUG - 2026-04-21 14:02:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:02:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:02:07 --> Input Class Initialized
+INFO - 2026-04-21 14:02:07 --> Language Class Initialized
+INFO - 2026-04-21 14:02:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:02:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:02:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:02:07 --> Security Class Initialized
+INFO - 2026-04-21 14:02:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: security_helper
+DEBUG - 2026-04-21 14:02:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:02:07 --> Input Class Initialized
+INFO - 2026-04-21 14:02:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:02:07 --> Language Class Initialized
+INFO - 2026-04-21 14:02:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:02:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:02:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:02:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:02:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:02:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:02:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:02:07 --> Email Class Initialized
+INFO - 2026-04-21 14:02:07 --> Email Class Initialized
+INFO - 2026-04-21 14:02:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:02:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:02:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:02:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:02:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:02:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:02:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:02:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:02:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:02:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:02:07 --> Email Class Initialized
+INFO - 2026-04-21 14:02:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:02:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:02:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:02:07 --> Total execution time: 0.0830
+INFO - 2026-04-21 14:02:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:02:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:02:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:02:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:02:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:02:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:03:07 --> Config Class Initialized
+INFO - 2026-04-21 14:03:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:03:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:03:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:03:07 --> URI Class Initialized
+INFO - 2026-04-21 14:03:07 --> Config Class Initialized
+INFO - 2026-04-21 14:03:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:03:07 --> Router Class Initialized
+INFO - 2026-04-21 14:03:07 --> Output Class Initialized
+DEBUG - 2026-04-21 14:03:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:03:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:03:07 --> URI Class Initialized
+INFO - 2026-04-21 14:03:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:03:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:03:07 --> Router Class Initialized
+INFO - 2026-04-21 14:03:07 --> Input Class Initialized
+INFO - 2026-04-21 14:03:07 --> Language Class Initialized
+INFO - 2026-04-21 14:03:07 --> Output Class Initialized
+INFO - 2026-04-21 14:03:07 --> Security Class Initialized
+INFO - 2026-04-21 14:03:07 --> Loader Class Initialized
+DEBUG - 2026-04-21 14:03:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:03:07 --> Input Class Initialized
+INFO - 2026-04-21 14:03:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:03:07 --> Language Class Initialized
+INFO - 2026-04-21 14:03:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:03:07 --> Config Class Initialized
+INFO - 2026-04-21 14:03:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:03:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:03:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:03:07 --> Helper loaded: security_helper
+DEBUG - 2026-04-21 14:03:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:03:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:03:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:03:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:03:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:03:07 --> URI Class Initialized
+INFO - 2026-04-21 14:03:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:03:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:03:07 --> Router Class Initialized
+INFO - 2026-04-21 14:03:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:03:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:03:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:03:07 --> Output Class Initialized
+INFO - 2026-04-21 14:03:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:03:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:03:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:03:07 --> Security Class Initialized
+INFO - 2026-04-21 14:03:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:03:07 --> Helper loaded: inflector_helper
+DEBUG - 2026-04-21 14:03:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:03:07 --> Input Class Initialized
+INFO - 2026-04-21 14:03:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:03:07 --> Language Class Initialized
+INFO - 2026-04-21 14:03:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:03:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:03:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:03:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:03:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:03:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:03:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:03:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:03:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:03:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:03:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:03:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:03:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:03:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:03:07 --> Email Class Initialized
+INFO - 2026-04-21 14:03:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:03:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:03:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:03:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:03:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:03:07 --> Controller Class Initialized
+INFO - 2026-04-21 14:03:07 --> Database Driver Class Initialized
+DEBUG - 2026-04-21 14:03:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:03:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:03:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:03:07 --> Email Class Initialized
+INFO - 2026-04-21 14:03:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:03:07 --> Email Class Initialized
+INFO - 2026-04-21 14:03:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:03:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:03:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:03:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:03:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:03:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:03:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:03:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:03:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:03:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:03:07 --> Total execution time: 0.1085
+INFO - 2026-04-21 14:04:07 --> Config Class Initialized
+INFO - 2026-04-21 14:04:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:04:07 --> Config Class Initialized
+INFO - 2026-04-21 14:04:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:04:07 --> Config Class Initialized
+INFO - 2026-04-21 14:04:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:04:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:04:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:04:07 --> URI Class Initialized
+DEBUG - 2026-04-21 14:04:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:04:07 --> Utf8 Class Initialized
+DEBUG - 2026-04-21 14:04:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:04:07 --> Router Class Initialized
+INFO - 2026-04-21 14:04:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:04:07 --> URI Class Initialized
+INFO - 2026-04-21 14:04:07 --> URI Class Initialized
+INFO - 2026-04-21 14:04:07 --> Output Class Initialized
+INFO - 2026-04-21 14:04:07 --> Router Class Initialized
+INFO - 2026-04-21 14:04:07 --> Output Class Initialized
+INFO - 2026-04-21 14:04:07 --> Security Class Initialized
+INFO - 2026-04-21 14:04:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:04:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:04:07 --> Input Class Initialized
+DEBUG - 2026-04-21 14:04:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:04:07 --> Input Class Initialized
+INFO - 2026-04-21 14:04:07 --> Router Class Initialized
+INFO - 2026-04-21 14:04:07 --> Language Class Initialized
+INFO - 2026-04-21 14:04:07 --> Output Class Initialized
+INFO - 2026-04-21 14:04:07 --> Language Class Initialized
+INFO - 2026-04-21 14:04:07 --> Security Class Initialized
+INFO - 2026-04-21 14:04:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:04:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:04:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:04:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: form_helper
+DEBUG - 2026-04-21 14:04:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:04:07 --> Input Class Initialized
+INFO - 2026-04-21 14:04:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:04:07 --> Language Class Initialized
+INFO - 2026-04-21 14:04:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:04:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:04:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:04:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:04:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:04:07 --> Email Class Initialized
+INFO - 2026-04-21 14:04:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:04:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:04:07 --> Controller Class Initialized
+INFO - 2026-04-21 14:04:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:04:07 --> Email Class Initialized
+INFO - 2026-04-21 14:04:07 --> Helper loaded: file_helper
+DEBUG - 2026-04-21 14:04:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:04:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:04:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:04:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:04:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:04:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:04:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:04:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:04:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:04:07 --> Controller Class Initialized
+INFO - 2026-04-21 14:04:07 --> Helper loaded: pagination_helper
+DEBUG - 2026-04-21 14:04:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:04:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:04:07 --> Total execution time: 0.1087
+INFO - 2026-04-21 14:04:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:04:07 --> Email Class Initialized
+INFO - 2026-04-21 14:04:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:04:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:04:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:04:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:04:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:04:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:05:07 --> Config Class Initialized
+INFO - 2026-04-21 14:05:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:05:07 --> Config Class Initialized
+INFO - 2026-04-21 14:05:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:05:07 --> Config Class Initialized
+DEBUG - 2026-04-21 14:05:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:05:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:05:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:05:07 --> URI Class Initialized
+DEBUG - 2026-04-21 14:05:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:05:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:05:07 --> Router Class Initialized
+INFO - 2026-04-21 14:05:07 --> URI Class Initialized
+INFO - 2026-04-21 14:05:07 --> Output Class Initialized
+INFO - 2026-04-21 14:05:07 --> Router Class Initialized
+INFO - 2026-04-21 14:05:07 --> Security Class Initialized
+INFO - 2026-04-21 14:05:07 --> Output Class Initialized
+DEBUG - 2026-04-21 14:05:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:05:07 --> Input Class Initialized
+INFO - 2026-04-21 14:05:07 --> Language Class Initialized
+INFO - 2026-04-21 14:05:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:05:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:05:07 --> Database Driver Class Initialized
+DEBUG - 2026-04-21 14:05:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:05:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:05:07 --> Security Class Initialized
+INFO - 2026-04-21 14:05:07 --> URI Class Initialized
+DEBUG - 2026-04-21 14:05:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:05:07 --> Input Class Initialized
+INFO - 2026-04-21 14:05:07 --> Language Class Initialized
+INFO - 2026-04-21 14:05:07 --> Router Class Initialized
+INFO - 2026-04-21 14:05:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:05:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:05:07 --> Output Class Initialized
+INFO - 2026-04-21 14:05:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:05:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:05:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:05:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:05:07 --> Input Class Initialized
+INFO - 2026-04-21 14:05:07 --> Language Class Initialized
+INFO - 2026-04-21 14:05:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:05:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:05:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:05:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:05:07 --> Email Class Initialized
+INFO - 2026-04-21 14:05:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:05:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:05:07 --> Email Class Initialized
+INFO - 2026-04-21 14:05:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:05:07 --> Controller Class Initialized
+INFO - 2026-04-21 14:05:07 --> Email Class Initialized
+DEBUG - 2026-04-21 14:05:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:05:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:05:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:05:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:05:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:05:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:05:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:05:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:05:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:05:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:05:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:05:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:05:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:05:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:05:07 --> Total execution time: 0.2338
+INFO - 2026-04-21 14:06:07 --> Config Class Initialized
+INFO - 2026-04-21 14:06:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:06:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:06:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:06:07 --> URI Class Initialized
+INFO - 2026-04-21 14:06:07 --> Router Class Initialized
+INFO - 2026-04-21 14:06:07 --> Output Class Initialized
+INFO - 2026-04-21 14:06:07 --> Security Class Initialized
+INFO - 2026-04-21 14:06:07 --> Config Class Initialized
+DEBUG - 2026-04-21 14:06:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:06:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:06:07 --> Input Class Initialized
+INFO - 2026-04-21 14:06:07 --> Language Class Initialized
+INFO - 2026-04-21 14:06:07 --> Loader Class Initialized
+DEBUG - 2026-04-21 14:06:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:06:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:06:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:06:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:06:07 --> URI Class Initialized
+INFO - 2026-04-21 14:06:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:06:07 --> Router Class Initialized
+INFO - 2026-04-21 14:06:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:06:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:06:07 --> Output Class Initialized
+INFO - 2026-04-21 14:06:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:06:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:06:07 --> Security Class Initialized
+INFO - 2026-04-21 14:06:07 --> Helper loaded: download_helper
+DEBUG - 2026-04-21 14:06:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:06:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:06:07 --> Input Class Initialized
+INFO - 2026-04-21 14:06:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:06:07 --> Language Class Initialized
+INFO - 2026-04-21 14:06:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:06:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:06:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:06:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:06:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:06:07 --> Email Class Initialized
+INFO - 2026-04-21 14:06:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:06:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:06:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:06:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:06:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:06:07 --> Total execution time: 0.0786
+INFO - 2026-04-21 14:06:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:06:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:06:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:06:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:06:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:06:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:06:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:06:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:06:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:06:07 --> Email Class Initialized
+INFO - 2026-04-21 14:06:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:06:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:06:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:06:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:06:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:06:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:06:07 --> Config Class Initialized
+INFO - 2026-04-21 14:06:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:06:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:06:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:06:07 --> URI Class Initialized
+INFO - 2026-04-21 14:06:07 --> Router Class Initialized
+INFO - 2026-04-21 14:06:07 --> Output Class Initialized
+INFO - 2026-04-21 14:06:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:06:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:06:07 --> Input Class Initialized
+INFO - 2026-04-21 14:06:07 --> Language Class Initialized
+INFO - 2026-04-21 14:06:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:06:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:06:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:06:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:06:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:06:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:06:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:06:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:06:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:06:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:06:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:06:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:06:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:06:07 --> Email Class Initialized
+INFO - 2026-04-21 14:06:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:06:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:06:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:06:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:06:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:06:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:07:07 --> Config Class Initialized
+INFO - 2026-04-21 14:07:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:07:07 --> Config Class Initialized
+INFO - 2026-04-21 14:07:07 --> Config Class Initialized
+INFO - 2026-04-21 14:07:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:07:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:07:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:07:07 --> Utf8 Class Initialized
+DEBUG - 2026-04-21 14:07:07 --> UTF-8 Support Enabled
+DEBUG - 2026-04-21 14:07:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:07:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:07:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:07:07 --> URI Class Initialized
+INFO - 2026-04-21 14:07:07 --> URI Class Initialized
+INFO - 2026-04-21 14:07:07 --> URI Class Initialized
+INFO - 2026-04-21 14:07:07 --> Router Class Initialized
+INFO - 2026-04-21 14:07:07 --> Router Class Initialized
+INFO - 2026-04-21 14:07:07 --> Router Class Initialized
+INFO - 2026-04-21 14:07:07 --> Output Class Initialized
+INFO - 2026-04-21 14:07:07 --> Output Class Initialized
+INFO - 2026-04-21 14:07:07 --> Output Class Initialized
+INFO - 2026-04-21 14:07:07 --> Security Class Initialized
+INFO - 2026-04-21 14:07:07 --> Security Class Initialized
+INFO - 2026-04-21 14:07:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:07:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:07:07 --> Input Class Initialized
+DEBUG - 2026-04-21 14:07:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:07:07 --> Input Class Initialized
+DEBUG - 2026-04-21 14:07:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:07:07 --> Language Class Initialized
+INFO - 2026-04-21 14:07:07 --> Input Class Initialized
+INFO - 2026-04-21 14:07:07 --> Language Class Initialized
+INFO - 2026-04-21 14:07:07 --> Language Class Initialized
+INFO - 2026-04-21 14:07:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:07:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:07:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:07:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:07:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:07:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:07:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:07:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:07:07 --> Email Class Initialized
+INFO - 2026-04-21 14:07:07 --> Email Class Initialized
+INFO - 2026-04-21 14:07:07 --> Email Class Initialized
+INFO - 2026-04-21 14:07:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:07:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:07:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:07:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:07:07 --> Total execution time: 0.0621
+INFO - 2026-04-21 14:07:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:07:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:07:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:07:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:07:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:07:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:07:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:07:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:07:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:07:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:07:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:07:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:08:07 --> Config Class Initialized
+INFO - 2026-04-21 14:08:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:08:07 --> Config Class Initialized
+INFO - 2026-04-21 14:08:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:08:07 --> Config Class Initialized
+INFO - 2026-04-21 14:08:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:08:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:08:07 --> Utf8 Class Initialized
+DEBUG - 2026-04-21 14:08:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:08:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:08:07 --> URI Class Initialized
+INFO - 2026-04-21 14:08:07 --> URI Class Initialized
+INFO - 2026-04-21 14:08:07 --> Router Class Initialized
+DEBUG - 2026-04-21 14:08:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:08:07 --> Router Class Initialized
+INFO - 2026-04-21 14:08:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:08:07 --> Output Class Initialized
+INFO - 2026-04-21 14:08:07 --> URI Class Initialized
+INFO - 2026-04-21 14:08:07 --> Output Class Initialized
+INFO - 2026-04-21 14:08:07 --> Security Class Initialized
+INFO - 2026-04-21 14:08:07 --> Router Class Initialized
+DEBUG - 2026-04-21 14:08:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:08:07 --> Input Class Initialized
+INFO - 2026-04-21 14:08:07 --> Language Class Initialized
+INFO - 2026-04-21 14:08:07 --> Output Class Initialized
+INFO - 2026-04-21 14:08:07 --> Security Class Initialized
+INFO - 2026-04-21 14:08:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:08:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:08:07 --> Loader Class Initialized
+DEBUG - 2026-04-21 14:08:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:08:07 --> Input Class Initialized
+INFO - 2026-04-21 14:08:07 --> Input Class Initialized
+INFO - 2026-04-21 14:08:07 --> Language Class Initialized
+INFO - 2026-04-21 14:08:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:08:07 --> Language Class Initialized
+INFO - 2026-04-21 14:08:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:08:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:08:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:08:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:08:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:08:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:08:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:08:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:08:07 --> Email Class Initialized
+INFO - 2026-04-21 14:08:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:08:07 --> Email Class Initialized
+INFO - 2026-04-21 14:08:07 --> Email Class Initialized
+INFO - 2026-04-21 14:08:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:08:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:08:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:08:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:08:07 --> Total execution time: 0.0809
+INFO - 2026-04-21 14:08:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:08:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:08:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:08:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:08:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:08:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:08:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:08:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:08:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:08:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:08:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:08:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:09:07 --> Config Class Initialized
+INFO - 2026-04-21 14:09:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:09:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:09:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:09:07 --> URI Class Initialized
+INFO - 2026-04-21 14:09:07 --> Router Class Initialized
+INFO - 2026-04-21 14:09:07 --> Output Class Initialized
+INFO - 2026-04-21 14:09:07 --> Config Class Initialized
+INFO - 2026-04-21 14:09:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:09:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:09:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:09:07 --> Input Class Initialized
+DEBUG - 2026-04-21 14:09:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:09:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:09:07 --> Language Class Initialized
+INFO - 2026-04-21 14:09:07 --> URI Class Initialized
+INFO - 2026-04-21 14:09:08 --> Loader Class Initialized
+INFO - 2026-04-21 14:09:08 --> Router Class Initialized
+INFO - 2026-04-21 14:09:08 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:09:08 --> Output Class Initialized
+INFO - 2026-04-21 14:09:08 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:09:08 --> Security Class Initialized
+INFO - 2026-04-21 14:09:08 --> Helper loaded: form_helper
+DEBUG - 2026-04-21 14:09:08 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:09:08 --> Input Class Initialized
+INFO - 2026-04-21 14:09:08 --> Language Class Initialized
+INFO - 2026-04-21 14:09:08 --> Loader Class Initialized
+INFO - 2026-04-21 14:09:08 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:09:08 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:09:08 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:09:08 --> Email Class Initialized
+INFO - 2026-04-21 14:09:08 --> Email Class Initialized
+INFO - 2026-04-21 14:09:08 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:09:08 --> Controller Class Initialized
+INFO - 2026-04-21 14:09:08 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:09:08 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:09:08 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:09:08 --> Final output sent to browser
+DEBUG - 2026-04-21 14:09:08 --> Total execution time: 0.3457
+DEBUG - 2026-04-21 14:09:08 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:09:08 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:09:08 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:09:08 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:09:08 --> Config Class Initialized
+INFO - 2026-04-21 14:09:08 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:09:08 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:09:08 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:09:08 --> URI Class Initialized
+INFO - 2026-04-21 14:09:08 --> Router Class Initialized
+INFO - 2026-04-21 14:09:08 --> Output Class Initialized
+INFO - 2026-04-21 14:09:08 --> Security Class Initialized
+DEBUG - 2026-04-21 14:09:08 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:09:08 --> Input Class Initialized
+INFO - 2026-04-21 14:09:08 --> Language Class Initialized
+INFO - 2026-04-21 14:09:08 --> Loader Class Initialized
+INFO - 2026-04-21 14:09:08 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:09:08 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:09:08 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:09:08 --> Email Class Initialized
+INFO - 2026-04-21 14:09:08 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:09:08 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:09:08 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:09:08 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:09:08 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:09:08 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:10:07 --> Config Class Initialized
+INFO - 2026-04-21 14:10:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:10:07 --> Config Class Initialized
+INFO - 2026-04-21 14:10:07 --> Config Class Initialized
+INFO - 2026-04-21 14:10:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:10:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:10:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:10:07 --> Utf8 Class Initialized
+DEBUG - 2026-04-21 14:10:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:10:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:10:07 --> URI Class Initialized
+INFO - 2026-04-21 14:10:07 --> URI Class Initialized
+DEBUG - 2026-04-21 14:10:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:10:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:10:07 --> Router Class Initialized
+INFO - 2026-04-21 14:10:07 --> Router Class Initialized
+INFO - 2026-04-21 14:10:07 --> URI Class Initialized
+INFO - 2026-04-21 14:10:07 --> Output Class Initialized
+INFO - 2026-04-21 14:10:07 --> Output Class Initialized
+INFO - 2026-04-21 14:10:07 --> Router Class Initialized
+INFO - 2026-04-21 14:10:07 --> Security Class Initialized
+INFO - 2026-04-21 14:10:07 --> Security Class Initialized
+INFO - 2026-04-21 14:10:07 --> Output Class Initialized
+DEBUG - 2026-04-21 14:10:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:10:07 --> Input Class Initialized
+DEBUG - 2026-04-21 14:10:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:10:07 --> Input Class Initialized
+INFO - 2026-04-21 14:10:07 --> Language Class Initialized
+INFO - 2026-04-21 14:10:07 --> Language Class Initialized
+INFO - 2026-04-21 14:10:07 --> Security Class Initialized
+INFO - 2026-04-21 14:10:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:10:07 --> Loader Class Initialized
+DEBUG - 2026-04-21 14:10:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:10:07 --> Input Class Initialized
+INFO - 2026-04-21 14:10:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:10:07 --> Language Class Initialized
+INFO - 2026-04-21 14:10:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:10:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:10:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:10:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:10:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:10:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:10:07 --> Email Class Initialized
+INFO - 2026-04-21 14:10:07 --> Email Class Initialized
+INFO - 2026-04-21 14:10:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:10:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:10:07 --> Email Class Initialized
+INFO - 2026-04-21 14:10:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:10:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:10:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:10:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:10:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:10:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:10:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:10:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:10:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:10:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:10:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:10:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:10:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:10:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:10:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:10:07 --> Total execution time: 0.0916
+INFO - 2026-04-21 14:11:07 --> Config Class Initialized
+INFO - 2026-04-21 14:11:07 --> Config Class Initialized
+INFO - 2026-04-21 14:11:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:11:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:11:07 --> Config Class Initialized
+DEBUG - 2026-04-21 14:11:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:11:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:11:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:11:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:11:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:11:07 --> URI Class Initialized
+INFO - 2026-04-21 14:11:07 --> URI Class Initialized
+DEBUG - 2026-04-21 14:11:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:11:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:11:07 --> Router Class Initialized
+INFO - 2026-04-21 14:11:07 --> Router Class Initialized
+INFO - 2026-04-21 14:11:07 --> URI Class Initialized
+INFO - 2026-04-21 14:11:07 --> Output Class Initialized
+INFO - 2026-04-21 14:11:07 --> Output Class Initialized
+INFO - 2026-04-21 14:11:07 --> Router Class Initialized
+INFO - 2026-04-21 14:11:07 --> Security Class Initialized
+INFO - 2026-04-21 14:11:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:11:07 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2026-04-21 14:11:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:11:07 --> Input Class Initialized
+INFO - 2026-04-21 14:11:07 --> Input Class Initialized
+INFO - 2026-04-21 14:11:07 --> Output Class Initialized
+INFO - 2026-04-21 14:11:07 --> Language Class Initialized
+INFO - 2026-04-21 14:11:07 --> Language Class Initialized
+INFO - 2026-04-21 14:11:07 --> Security Class Initialized
+INFO - 2026-04-21 14:11:07 --> Loader Class Initialized
+DEBUG - 2026-04-21 14:11:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:11:07 --> Input Class Initialized
+INFO - 2026-04-21 14:11:07 --> Language Class Initialized
+INFO - 2026-04-21 14:11:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:11:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:11:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:11:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:11:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:11:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:11:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:11:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:11:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:11:07 --> Email Class Initialized
+INFO - 2026-04-21 14:11:07 --> Email Class Initialized
+INFO - 2026-04-21 14:11:07 --> Email Class Initialized
+INFO - 2026-04-21 14:11:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:11:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:11:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:11:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:11:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:11:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:11:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:11:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:11:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:11:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:11:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:11:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:11:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:11:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:11:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:11:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:11:07 --> Total execution time: 0.0929
+INFO - 2026-04-21 14:12:07 --> Config Class Initialized
+INFO - 2026-04-21 14:12:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:12:07 --> Config Class Initialized
+INFO - 2026-04-21 14:12:07 --> Config Class Initialized
+INFO - 2026-04-21 14:12:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:12:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:12:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:12:07 --> Utf8 Class Initialized
+DEBUG - 2026-04-21 14:12:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:12:07 --> Utf8 Class Initialized
+DEBUG - 2026-04-21 14:12:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:12:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:12:07 --> URI Class Initialized
+INFO - 2026-04-21 14:12:07 --> URI Class Initialized
+INFO - 2026-04-21 14:12:07 --> URI Class Initialized
+INFO - 2026-04-21 14:12:07 --> Router Class Initialized
+INFO - 2026-04-21 14:12:07 --> Router Class Initialized
+INFO - 2026-04-21 14:12:07 --> Router Class Initialized
+INFO - 2026-04-21 14:12:07 --> Output Class Initialized
+INFO - 2026-04-21 14:12:07 --> Output Class Initialized
+INFO - 2026-04-21 14:12:07 --> Security Class Initialized
+INFO - 2026-04-21 14:12:07 --> Output Class Initialized
+INFO - 2026-04-21 14:12:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:12:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:12:07 --> Input Class Initialized
+DEBUG - 2026-04-21 14:12:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:12:07 --> Language Class Initialized
+INFO - 2026-04-21 14:12:07 --> Input Class Initialized
+INFO - 2026-04-21 14:12:07 --> Language Class Initialized
+INFO - 2026-04-21 14:12:07 --> Security Class Initialized
+INFO - 2026-04-21 14:12:07 --> Loader Class Initialized
+DEBUG - 2026-04-21 14:12:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:12:07 --> Input Class Initialized
+INFO - 2026-04-21 14:12:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:12:07 --> Language Class Initialized
+INFO - 2026-04-21 14:12:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:12:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:12:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:12:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:12:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:12:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:12:07 --> Email Class Initialized
+INFO - 2026-04-21 14:12:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:12:07 --> Email Class Initialized
+INFO - 2026-04-21 14:12:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:12:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:12:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:12:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:12:07 --> Total execution time: 0.1074
+INFO - 2026-04-21 14:12:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:12:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:12:07 --> Controller Class Initialized
+INFO - 2026-04-21 14:12:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:12:07 --> Helper loaded: validation_helper
+DEBUG - 2026-04-21 14:12:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:12:07 --> Model "Communication_model" initialized
+INFO - 2026-04-21 14:12:07 --> Helper loaded: pagination_helper
+DEBUG - 2026-04-21 14:12:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:12:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:12:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:12:07 --> Email Class Initialized
+INFO - 2026-04-21 14:12:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:12:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:12:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:12:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:12:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:12:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:13:07 --> Config Class Initialized
+INFO - 2026-04-21 14:13:07 --> Config Class Initialized
+INFO - 2026-04-21 14:13:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:13:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:13:07 --> Config Class Initialized
+INFO - 2026-04-21 14:13:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:13:07 --> UTF-8 Support Enabled
+DEBUG - 2026-04-21 14:13:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:13:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:13:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:13:07 --> URI Class Initialized
+INFO - 2026-04-21 14:13:07 --> URI Class Initialized
+DEBUG - 2026-04-21 14:13:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:13:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:13:07 --> Router Class Initialized
+INFO - 2026-04-21 14:13:07 --> Router Class Initialized
+INFO - 2026-04-21 14:13:07 --> URI Class Initialized
+INFO - 2026-04-21 14:13:07 --> Output Class Initialized
+INFO - 2026-04-21 14:13:07 --> Router Class Initialized
+INFO - 2026-04-21 14:13:07 --> Output Class Initialized
+INFO - 2026-04-21 14:13:07 --> Security Class Initialized
+INFO - 2026-04-21 14:13:07 --> Security Class Initialized
+INFO - 2026-04-21 14:13:07 --> Output Class Initialized
+DEBUG - 2026-04-21 14:13:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:13:07 --> Input Class Initialized
+INFO - 2026-04-21 14:13:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:13:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:13:07 --> Input Class Initialized
+INFO - 2026-04-21 14:13:07 --> Language Class Initialized
+INFO - 2026-04-21 14:13:07 --> Language Class Initialized
+DEBUG - 2026-04-21 14:13:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:13:07 --> Input Class Initialized
+INFO - 2026-04-21 14:13:07 --> Language Class Initialized
+INFO - 2026-04-21 14:13:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:13:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:13:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:13:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:13:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:13:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:13:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:13:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:13:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:13:07 --> Email Class Initialized
+INFO - 2026-04-21 14:13:07 --> Email Class Initialized
+INFO - 2026-04-21 14:13:07 --> Email Class Initialized
+INFO - 2026-04-21 14:13:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:13:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:13:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:13:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:13:07 --> Total execution time: 0.0685
+INFO - 2026-04-21 14:13:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:13:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:13:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:13:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:13:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:13:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:13:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:13:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:13:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:13:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:13:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:13:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:14:07 --> Config Class Initialized
+INFO - 2026-04-21 14:14:07 --> Config Class Initialized
+INFO - 2026-04-21 14:14:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:14:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:14:07 --> Config Class Initialized
+INFO - 2026-04-21 14:14:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:14:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:14:07 --> Utf8 Class Initialized
+DEBUG - 2026-04-21 14:14:07 --> UTF-8 Support Enabled
+DEBUG - 2026-04-21 14:14:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:14:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:14:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:14:07 --> URI Class Initialized
+INFO - 2026-04-21 14:14:07 --> URI Class Initialized
+INFO - 2026-04-21 14:14:07 --> URI Class Initialized
+INFO - 2026-04-21 14:14:07 --> Router Class Initialized
+INFO - 2026-04-21 14:14:07 --> Router Class Initialized
+INFO - 2026-04-21 14:14:07 --> Router Class Initialized
+INFO - 2026-04-21 14:14:07 --> Output Class Initialized
+INFO - 2026-04-21 14:14:07 --> Output Class Initialized
+INFO - 2026-04-21 14:14:07 --> Security Class Initialized
+INFO - 2026-04-21 14:14:07 --> Security Class Initialized
+INFO - 2026-04-21 14:14:07 --> Output Class Initialized
+DEBUG - 2026-04-21 14:14:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:14:07 --> Input Class Initialized
+INFO - 2026-04-21 14:14:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:14:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:14:07 --> Input Class Initialized
+INFO - 2026-04-21 14:14:07 --> Language Class Initialized
+INFO - 2026-04-21 14:14:07 --> Language Class Initialized
+DEBUG - 2026-04-21 14:14:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:14:07 --> Input Class Initialized
+INFO - 2026-04-21 14:14:07 --> Language Class Initialized
+INFO - 2026-04-21 14:14:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:14:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:14:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:14:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:14:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:14:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:14:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:14:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:14:07 --> Email Class Initialized
+INFO - 2026-04-21 14:14:07 --> Email Class Initialized
+INFO - 2026-04-21 14:14:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:14:07 --> Email Class Initialized
+INFO - 2026-04-21 14:14:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:14:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:14:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:14:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:14:07 --> Total execution time: 0.0658
+INFO - 2026-04-21 14:14:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:14:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:14:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:14:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:14:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:14:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:14:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:14:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:14:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:14:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:14:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:14:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:15:07 --> Config Class Initialized
+INFO - 2026-04-21 14:15:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:15:07 --> Config Class Initialized
+INFO - 2026-04-21 14:15:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:15:07 --> Config Class Initialized
+INFO - 2026-04-21 14:15:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:15:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:15:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:15:07 --> URI Class Initialized
+DEBUG - 2026-04-21 14:15:07 --> UTF-8 Support Enabled
+DEBUG - 2026-04-21 14:15:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:15:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:15:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:15:07 --> Router Class Initialized
+INFO - 2026-04-21 14:15:07 --> URI Class Initialized
+INFO - 2026-04-21 14:15:07 --> URI Class Initialized
+INFO - 2026-04-21 14:15:07 --> Router Class Initialized
+INFO - 2026-04-21 14:15:07 --> Output Class Initialized
+INFO - 2026-04-21 14:15:07 --> Router Class Initialized
+INFO - 2026-04-21 14:15:07 --> Security Class Initialized
+INFO - 2026-04-21 14:15:07 --> Output Class Initialized
+INFO - 2026-04-21 14:15:07 --> Output Class Initialized
+DEBUG - 2026-04-21 14:15:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:15:07 --> Security Class Initialized
+INFO - 2026-04-21 14:15:07 --> Input Class Initialized
+INFO - 2026-04-21 14:15:07 --> Security Class Initialized
+INFO - 2026-04-21 14:15:07 --> Language Class Initialized
+DEBUG - 2026-04-21 14:15:07 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2026-04-21 14:15:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:15:07 --> Input Class Initialized
+INFO - 2026-04-21 14:15:07 --> Language Class Initialized
+INFO - 2026-04-21 14:15:07 --> Input Class Initialized
+INFO - 2026-04-21 14:15:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:15:07 --> Language Class Initialized
+INFO - 2026-04-21 14:15:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:15:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:15:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:15:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:15:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:15:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:15:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:15:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:15:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:15:07 --> Email Class Initialized
+INFO - 2026-04-21 14:15:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:15:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:15:07 --> Email Class Initialized
+INFO - 2026-04-21 14:15:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:15:07 --> Controller Class Initialized
+INFO - 2026-04-21 14:15:07 --> Session: Class initialized using 'database' driver.
+DEBUG - 2026-04-21 14:15:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:15:07 --> Controller Class Initialized
+INFO - 2026-04-21 14:15:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:15:07 --> Total execution time: 0.0701
+DEBUG - 2026-04-21 14:15:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:15:07 --> Model "Communication_model" initialized
+INFO - 2026-04-21 14:15:07 --> Database Driver Class Initialized
+DEBUG - 2026-04-21 14:15:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:15:07 --> Email Class Initialized
+INFO - 2026-04-21 14:15:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:15:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:15:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:15:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:15:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:15:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:15:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:16:07 --> Config Class Initialized
+INFO - 2026-04-21 14:16:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:16:07 --> Config Class Initialized
+INFO - 2026-04-21 14:16:07 --> Config Class Initialized
+INFO - 2026-04-21 14:16:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:16:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:16:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:16:07 --> Utf8 Class Initialized
+DEBUG - 2026-04-21 14:16:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:16:07 --> Utf8 Class Initialized
+DEBUG - 2026-04-21 14:16:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:16:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:16:07 --> URI Class Initialized
+INFO - 2026-04-21 14:16:07 --> URI Class Initialized
+INFO - 2026-04-21 14:16:07 --> URI Class Initialized
+INFO - 2026-04-21 14:16:07 --> Router Class Initialized
+INFO - 2026-04-21 14:16:07 --> Router Class Initialized
+INFO - 2026-04-21 14:16:07 --> Router Class Initialized
+INFO - 2026-04-21 14:16:07 --> Output Class Initialized
+INFO - 2026-04-21 14:16:07 --> Output Class Initialized
+INFO - 2026-04-21 14:16:07 --> Output Class Initialized
+INFO - 2026-04-21 14:16:07 --> Security Class Initialized
+INFO - 2026-04-21 14:16:07 --> Security Class Initialized
+INFO - 2026-04-21 14:16:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:16:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:16:07 --> Input Class Initialized
+INFO - 2026-04-21 14:16:07 --> Language Class Initialized
+DEBUG - 2026-04-21 14:16:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:16:07 --> Input Class Initialized
+INFO - 2026-04-21 14:16:07 --> Language Class Initialized
+DEBUG - 2026-04-21 14:16:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:16:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:16:07 --> Input Class Initialized
+INFO - 2026-04-21 14:16:07 --> Language Class Initialized
+INFO - 2026-04-21 14:16:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:16:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:16:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:16:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:16:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:16:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:16:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:16:07 --> Email Class Initialized
+INFO - 2026-04-21 14:16:07 --> Email Class Initialized
+INFO - 2026-04-21 14:16:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:16:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:16:07 --> Email Class Initialized
+INFO - 2026-04-21 14:16:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:16:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:16:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:16:07 --> Total execution time: 0.0682
+INFO - 2026-04-21 14:16:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:16:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:16:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:16:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:16:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:16:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:16:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:16:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:16:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:16:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:16:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:16:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:17:07 --> Config Class Initialized
+INFO - 2026-04-21 14:17:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:17:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:17:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:17:07 --> URI Class Initialized
+INFO - 2026-04-21 14:17:07 --> Config Class Initialized
+INFO - 2026-04-21 14:17:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:17:07 --> Config Class Initialized
+INFO - 2026-04-21 14:17:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:17:07 --> Router Class Initialized
+INFO - 2026-04-21 14:17:07 --> Output Class Initialized
+DEBUG - 2026-04-21 14:17:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:17:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:17:07 --> Security Class Initialized
+INFO - 2026-04-21 14:17:07 --> URI Class Initialized
+DEBUG - 2026-04-21 14:17:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:17:07 --> Utf8 Class Initialized
+DEBUG - 2026-04-21 14:17:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:17:07 --> Input Class Initialized
+INFO - 2026-04-21 14:17:07 --> Router Class Initialized
+INFO - 2026-04-21 14:17:07 --> Language Class Initialized
+INFO - 2026-04-21 14:17:07 --> URI Class Initialized
+INFO - 2026-04-21 14:17:07 --> Output Class Initialized
+INFO - 2026-04-21 14:17:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:17:07 --> Router Class Initialized
+INFO - 2026-04-21 14:17:07 --> Security Class Initialized
+INFO - 2026-04-21 14:17:07 --> Helper loaded: url_helper
+DEBUG - 2026-04-21 14:17:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:17:07 --> Input Class Initialized
+INFO - 2026-04-21 14:17:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:17:07 --> Language Class Initialized
+INFO - 2026-04-21 14:17:07 --> Output Class Initialized
+INFO - 2026-04-21 14:17:07 --> Security Class Initialized
+INFO - 2026-04-21 14:17:07 --> Helper loaded: form_helper
+DEBUG - 2026-04-21 14:17:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:17:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:17:07 --> Input Class Initialized
+INFO - 2026-04-21 14:17:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:17:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:17:07 --> Language Class Initialized
+INFO - 2026-04-21 14:17:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:17:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:17:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:17:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:17:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:17:07 --> Email Class Initialized
+INFO - 2026-04-21 14:17:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:17:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:17:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:17:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:17:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:17:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:17:07 --> Total execution time: 0.0650
+INFO - 2026-04-21 14:17:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:17:07 --> Email Class Initialized
+INFO - 2026-04-21 14:17:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:17:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:17:07 --> Email Class Initialized
+INFO - 2026-04-21 14:17:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:17:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:17:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:17:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:17:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:17:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:17:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:17:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:17:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:17:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:17:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:18:07 --> Config Class Initialized
+INFO - 2026-04-21 14:18:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:18:07 --> Config Class Initialized
+INFO - 2026-04-21 14:18:07 --> Config Class Initialized
+INFO - 2026-04-21 14:18:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:18:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:18:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:18:07 --> Utf8 Class Initialized
+DEBUG - 2026-04-21 14:18:07 --> UTF-8 Support Enabled
+DEBUG - 2026-04-21 14:18:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:18:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:18:07 --> URI Class Initialized
+INFO - 2026-04-21 14:18:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:18:07 --> URI Class Initialized
+INFO - 2026-04-21 14:18:07 --> Router Class Initialized
+INFO - 2026-04-21 14:18:07 --> URI Class Initialized
+INFO - 2026-04-21 14:18:07 --> Router Class Initialized
+INFO - 2026-04-21 14:18:07 --> Router Class Initialized
+INFO - 2026-04-21 14:18:07 --> Output Class Initialized
+INFO - 2026-04-21 14:18:07 --> Output Class Initialized
+INFO - 2026-04-21 14:18:07 --> Output Class Initialized
+INFO - 2026-04-21 14:18:07 --> Security Class Initialized
+INFO - 2026-04-21 14:18:07 --> Security Class Initialized
+INFO - 2026-04-21 14:18:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:18:07 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2026-04-21 14:18:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:18:07 --> Input Class Initialized
+DEBUG - 2026-04-21 14:18:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:18:07 --> Input Class Initialized
+INFO - 2026-04-21 14:18:07 --> Input Class Initialized
+INFO - 2026-04-21 14:18:07 --> Language Class Initialized
+INFO - 2026-04-21 14:18:07 --> Language Class Initialized
+INFO - 2026-04-21 14:18:07 --> Language Class Initialized
+INFO - 2026-04-21 14:18:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:18:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:18:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:18:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:18:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:18:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:18:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:18:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:18:07 --> Email Class Initialized
+INFO - 2026-04-21 14:18:07 --> Email Class Initialized
+INFO - 2026-04-21 14:18:07 --> Email Class Initialized
+INFO - 2026-04-21 14:18:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:18:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:18:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:18:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:18:07 --> Total execution time: 0.0679
+INFO - 2026-04-21 14:18:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:18:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:18:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:18:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:18:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:18:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:18:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:18:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:18:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:18:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:18:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:18:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:19:07 --> Config Class Initialized
+INFO - 2026-04-21 14:19:07 --> Config Class Initialized
+INFO - 2026-04-21 14:19:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:19:07 --> Config Class Initialized
+INFO - 2026-04-21 14:19:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:19:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:19:07 --> UTF-8 Support Enabled
+DEBUG - 2026-04-21 14:19:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:19:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:19:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:19:07 --> URI Class Initialized
+INFO - 2026-04-21 14:19:07 --> URI Class Initialized
+DEBUG - 2026-04-21 14:19:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:19:07 --> Router Class Initialized
+INFO - 2026-04-21 14:19:07 --> Router Class Initialized
+INFO - 2026-04-21 14:19:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:19:07 --> URI Class Initialized
+INFO - 2026-04-21 14:19:07 --> Output Class Initialized
+INFO - 2026-04-21 14:19:07 --> Output Class Initialized
+INFO - 2026-04-21 14:19:07 --> Router Class Initialized
+INFO - 2026-04-21 14:19:07 --> Security Class Initialized
+INFO - 2026-04-21 14:19:07 --> Output Class Initialized
+INFO - 2026-04-21 14:19:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:19:07 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2026-04-21 14:19:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:19:07 --> Security Class Initialized
+INFO - 2026-04-21 14:19:07 --> Input Class Initialized
+INFO - 2026-04-21 14:19:07 --> Input Class Initialized
+INFO - 2026-04-21 14:19:07 --> Language Class Initialized
+DEBUG - 2026-04-21 14:19:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:19:07 --> Language Class Initialized
+INFO - 2026-04-21 14:19:07 --> Input Class Initialized
+INFO - 2026-04-21 14:19:07 --> Language Class Initialized
+INFO - 2026-04-21 14:19:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:19:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:19:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:19:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:19:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:19:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:19:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:19:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:19:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:19:07 --> Email Class Initialized
+INFO - 2026-04-21 14:19:07 --> Email Class Initialized
+INFO - 2026-04-21 14:19:07 --> Email Class Initialized
+INFO - 2026-04-21 14:19:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:19:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:19:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:19:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:19:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:19:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:19:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:19:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:19:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:19:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:19:07 --> Total execution time: 0.0860
+INFO - 2026-04-21 14:19:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:19:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:19:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:19:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:19:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:19:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:20:07 --> Config Class Initialized
+INFO - 2026-04-21 14:20:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:20:07 --> Config Class Initialized
+INFO - 2026-04-21 14:20:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:20:07 --> Config Class Initialized
+INFO - 2026-04-21 14:20:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:20:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:20:07 --> Utf8 Class Initialized
+DEBUG - 2026-04-21 14:20:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:20:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:20:07 --> URI Class Initialized
+DEBUG - 2026-04-21 14:20:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:20:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:20:07 --> URI Class Initialized
+INFO - 2026-04-21 14:20:07 --> Router Class Initialized
+INFO - 2026-04-21 14:20:07 --> URI Class Initialized
+INFO - 2026-04-21 14:20:07 --> Router Class Initialized
+INFO - 2026-04-21 14:20:07 --> Output Class Initialized
+INFO - 2026-04-21 14:20:07 --> Router Class Initialized
+INFO - 2026-04-21 14:20:07 --> Security Class Initialized
+INFO - 2026-04-21 14:20:07 --> Output Class Initialized
+DEBUG - 2026-04-21 14:20:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:20:07 --> Input Class Initialized
+INFO - 2026-04-21 14:20:07 --> Output Class Initialized
+INFO - 2026-04-21 14:20:07 --> Security Class Initialized
+INFO - 2026-04-21 14:20:07 --> Language Class Initialized
+INFO - 2026-04-21 14:20:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:20:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:20:07 --> Input Class Initialized
+DEBUG - 2026-04-21 14:20:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:20:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:20:07 --> Input Class Initialized
+INFO - 2026-04-21 14:20:07 --> Language Class Initialized
+INFO - 2026-04-21 14:20:07 --> Language Class Initialized
+INFO - 2026-04-21 14:20:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:20:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:20:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:20:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:20:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:20:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:20:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:20:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:20:07 --> Email Class Initialized
+INFO - 2026-04-21 14:20:07 --> Email Class Initialized
+INFO - 2026-04-21 14:20:07 --> Email Class Initialized
+INFO - 2026-04-21 14:20:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:20:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:20:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:20:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:20:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:20:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:20:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:20:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:20:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:20:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:20:07 --> Total execution time: 0.0797
+INFO - 2026-04-21 14:20:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:20:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:20:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:20:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:20:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:20:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:21:07 --> Config Class Initialized
+INFO - 2026-04-21 14:21:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:21:07 --> Config Class Initialized
+INFO - 2026-04-21 14:21:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:21:07 --> Config Class Initialized
+INFO - 2026-04-21 14:21:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:21:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:21:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:21:07 --> URI Class Initialized
+DEBUG - 2026-04-21 14:21:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:21:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:21:07 --> Router Class Initialized
+DEBUG - 2026-04-21 14:21:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:21:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:21:07 --> URI Class Initialized
+INFO - 2026-04-21 14:21:07 --> Output Class Initialized
+INFO - 2026-04-21 14:21:07 --> URI Class Initialized
+INFO - 2026-04-21 14:21:07 --> Router Class Initialized
+INFO - 2026-04-21 14:21:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:21:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:21:07 --> Output Class Initialized
+INFO - 2026-04-21 14:21:07 --> Input Class Initialized
+INFO - 2026-04-21 14:21:07 --> Router Class Initialized
+INFO - 2026-04-21 14:21:07 --> Language Class Initialized
+INFO - 2026-04-21 14:21:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:21:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:21:07 --> Output Class Initialized
+INFO - 2026-04-21 14:21:07 --> Input Class Initialized
+INFO - 2026-04-21 14:21:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:21:07 --> Language Class Initialized
+INFO - 2026-04-21 14:21:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:21:07 --> Security Class Initialized
+INFO - 2026-04-21 14:21:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:21:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:21:07 --> Helper loaded: url_helper
+DEBUG - 2026-04-21 14:21:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:21:07 --> Input Class Initialized
+INFO - 2026-04-21 14:21:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:21:07 --> Language Class Initialized
+INFO - 2026-04-21 14:21:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:21:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:21:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:21:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:21:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:21:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:21:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:21:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:21:07 --> Email Class Initialized
+INFO - 2026-04-21 14:21:07 --> Email Class Initialized
+INFO - 2026-04-21 14:21:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:21:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:21:07 --> Controller Class Initialized
+INFO - 2026-04-21 14:21:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:21:07 --> Controller Class Initialized
+INFO - 2026-04-21 14:21:07 --> Email Class Initialized
+DEBUG - 2026-04-21 14:21:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:21:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:21:07 --> Session class already loaded. Second attempt ignored.
+DEBUG - 2026-04-21 14:21:07 --> Total execution time: 0.0747
+INFO - 2026-04-21 14:21:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:21:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:21:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:21:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:21:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:21:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:21:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:21:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:21:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:22:08 --> Config Class Initialized
+INFO - 2026-04-21 14:22:08 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:22:08 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:22:08 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:22:08 --> URI Class Initialized
+INFO - 2026-04-21 14:22:08 --> Router Class Initialized
+INFO - 2026-04-21 14:22:08 --> Output Class Initialized
+INFO - 2026-04-21 14:22:08 --> Security Class Initialized
+DEBUG - 2026-04-21 14:22:08 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:22:08 --> Input Class Initialized
+INFO - 2026-04-21 14:22:08 --> Language Class Initialized
+INFO - 2026-04-21 14:22:08 --> Loader Class Initialized
+INFO - 2026-04-21 14:22:08 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:22:08 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:22:08 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:22:08 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:22:08 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:22:08 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:22:08 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:22:08 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:22:08 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:22:08 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:22:08 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:22:08 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:22:08 --> Email Class Initialized
+INFO - 2026-04-21 14:22:08 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:22:08 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:22:08 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:22:08 --> Final output sent to browser
+DEBUG - 2026-04-21 14:22:08 --> Total execution time: 0.3113
+INFO - 2026-04-21 14:22:09 --> Config Class Initialized
+INFO - 2026-04-21 14:22:09 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:22:09 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:22:09 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:22:09 --> URI Class Initialized
+INFO - 2026-04-21 14:22:09 --> Router Class Initialized
+INFO - 2026-04-21 14:22:09 --> Output Class Initialized
+INFO - 2026-04-21 14:22:09 --> Security Class Initialized
+DEBUG - 2026-04-21 14:22:09 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:22:09 --> Input Class Initialized
+INFO - 2026-04-21 14:22:09 --> Language Class Initialized
+INFO - 2026-04-21 14:22:09 --> Config Class Initialized
+INFO - 2026-04-21 14:22:09 --> Hooks Class Initialized
+INFO - 2026-04-21 14:22:09 --> Loader Class Initialized
+DEBUG - 2026-04-21 14:22:09 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:22:09 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:22:09 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:22:09 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:22:09 --> URI Class Initialized
+INFO - 2026-04-21 14:22:09 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:22:09 --> Router Class Initialized
+INFO - 2026-04-21 14:22:09 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:22:09 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:22:09 --> Output Class Initialized
+INFO - 2026-04-21 14:22:09 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:22:09 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:22:09 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:22:09 --> Security Class Initialized
+INFO - 2026-04-21 14:22:09 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:22:09 --> Helper loaded: validation_helper
+DEBUG - 2026-04-21 14:22:09 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:22:09 --> Input Class Initialized
+INFO - 2026-04-21 14:22:09 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:22:09 --> Language Class Initialized
+INFO - 2026-04-21 14:22:09 --> Loader Class Initialized
+INFO - 2026-04-21 14:22:09 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:22:09 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:22:09 --> Email Class Initialized
+INFO - 2026-04-21 14:22:09 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:22:09 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:22:09 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:22:09 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:22:09 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:22:09 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:22:09 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:22:09 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:22:09 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:22:09 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:22:09 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:22:09 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:22:09 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:22:09 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:22:09 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:22:09 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:22:09 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:22:09 --> Email Class Initialized
+INFO - 2026-04-21 14:22:09 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:22:09 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:22:09 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:22:09 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:22:09 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:22:09 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:23:07 --> Config Class Initialized
+INFO - 2026-04-21 14:23:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:23:07 --> Config Class Initialized
+INFO - 2026-04-21 14:23:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:23:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:23:07 --> Utf8 Class Initialized
+DEBUG - 2026-04-21 14:23:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:23:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:23:07 --> URI Class Initialized
+INFO - 2026-04-21 14:23:07 --> URI Class Initialized
+INFO - 2026-04-21 14:23:07 --> Router Class Initialized
+INFO - 2026-04-21 14:23:07 --> Router Class Initialized
+INFO - 2026-04-21 14:23:07 --> Output Class Initialized
+INFO - 2026-04-21 14:23:07 --> Output Class Initialized
+INFO - 2026-04-21 14:23:07 --> Security Class Initialized
+INFO - 2026-04-21 14:23:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:23:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:23:07 --> Input Class Initialized
+DEBUG - 2026-04-21 14:23:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:23:07 --> Input Class Initialized
+INFO - 2026-04-21 14:23:07 --> Language Class Initialized
+INFO - 2026-04-21 14:23:07 --> Language Class Initialized
+INFO - 2026-04-21 14:23:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:23:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:23:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:23:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:23:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:23:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:23:07 --> Email Class Initialized
+INFO - 2026-04-21 14:23:07 --> Email Class Initialized
+INFO - 2026-04-21 14:23:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:23:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:23:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:23:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:23:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:23:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:23:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:23:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:23:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:23:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:23:07 --> Total execution time: 0.1396
+INFO - 2026-04-21 14:23:07 --> Config Class Initialized
+INFO - 2026-04-21 14:23:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:23:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:23:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:23:07 --> URI Class Initialized
+INFO - 2026-04-21 14:23:07 --> Router Class Initialized
+INFO - 2026-04-21 14:23:07 --> Output Class Initialized
+INFO - 2026-04-21 14:23:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:23:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:23:07 --> Input Class Initialized
+INFO - 2026-04-21 14:23:07 --> Language Class Initialized
+INFO - 2026-04-21 14:23:08 --> Loader Class Initialized
+INFO - 2026-04-21 14:23:08 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:23:08 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:23:08 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:23:08 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:23:08 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:23:08 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:23:08 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:23:08 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:23:08 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:23:08 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:23:08 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:23:08 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:23:08 --> Email Class Initialized
+INFO - 2026-04-21 14:23:08 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:23:08 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:23:08 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:23:08 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:23:08 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:23:08 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:24:07 --> Config Class Initialized
+INFO - 2026-04-21 14:24:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:24:07 --> Config Class Initialized
+INFO - 2026-04-21 14:24:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:24:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:24:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:24:07 --> Config Class Initialized
+INFO - 2026-04-21 14:24:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:24:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:24:07 --> URI Class Initialized
+INFO - 2026-04-21 14:24:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:24:07 --> URI Class Initialized
+DEBUG - 2026-04-21 14:24:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:24:07 --> Router Class Initialized
+INFO - 2026-04-21 14:24:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:24:07 --> Router Class Initialized
+INFO - 2026-04-21 14:24:07 --> URI Class Initialized
+INFO - 2026-04-21 14:24:07 --> Output Class Initialized
+INFO - 2026-04-21 14:24:07 --> Router Class Initialized
+INFO - 2026-04-21 14:24:07 --> Output Class Initialized
+INFO - 2026-04-21 14:24:07 --> Security Class Initialized
+INFO - 2026-04-21 14:24:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:24:07 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2026-04-21 14:24:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:24:07 --> Input Class Initialized
+INFO - 2026-04-21 14:24:07 --> Input Class Initialized
+INFO - 2026-04-21 14:24:07 --> Output Class Initialized
+INFO - 2026-04-21 14:24:07 --> Language Class Initialized
+INFO - 2026-04-21 14:24:07 --> Language Class Initialized
+INFO - 2026-04-21 14:24:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:24:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:24:07 --> Input Class Initialized
+INFO - 2026-04-21 14:24:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:24:07 --> Language Class Initialized
+INFO - 2026-04-21 14:24:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:24:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:24:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:24:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:24:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:24:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:24:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:24:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:24:07 --> Email Class Initialized
+INFO - 2026-04-21 14:24:07 --> Email Class Initialized
+INFO - 2026-04-21 14:24:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:24:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:24:07 --> Controller Class Initialized
+INFO - 2026-04-21 14:24:07 --> Email Class Initialized
+DEBUG - 2026-04-21 14:24:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:24:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:24:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:24:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:24:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:24:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:24:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:24:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:24:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:24:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:24:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:24:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:24:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:24:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:24:07 --> Total execution time: 0.0929
+INFO - 2026-04-21 14:25:07 --> Config Class Initialized
+INFO - 2026-04-21 14:25:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:25:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:25:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:25:07 --> Config Class Initialized
+INFO - 2026-04-21 14:25:07 --> URI Class Initialized
+INFO - 2026-04-21 14:25:07 --> Router Class Initialized
+INFO - 2026-04-21 14:25:07 --> Output Class Initialized
+INFO - 2026-04-21 14:25:07 --> Security Class Initialized
+INFO - 2026-04-21 14:25:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:25:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:25:07 --> Input Class Initialized
+INFO - 2026-04-21 14:25:07 --> Language Class Initialized
+DEBUG - 2026-04-21 14:25:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:25:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:25:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:25:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:25:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:25:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:25:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:25:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:25:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:25:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:25:07 --> URI Class Initialized
+INFO - 2026-04-21 14:25:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:25:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:25:07 --> Router Class Initialized
+INFO - 2026-04-21 14:25:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:25:07 --> Output Class Initialized
+INFO - 2026-04-21 14:25:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:25:07 --> Config Class Initialized
+INFO - 2026-04-21 14:25:07 --> Security Class Initialized
+INFO - 2026-04-21 14:25:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:25:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:25:07 --> Input Class Initialized
+INFO - 2026-04-21 14:25:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:25:07 --> Language Class Initialized
+INFO - 2026-04-21 14:25:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:25:07 --> Email Class Initialized
+DEBUG - 2026-04-21 14:25:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:25:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:25:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:25:07 --> URI Class Initialized
+INFO - 2026-04-21 14:25:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:25:07 --> Router Class Initialized
+INFO - 2026-04-21 14:25:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:25:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:25:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:25:07 --> Output Class Initialized
+INFO - 2026-04-21 14:25:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:25:07 --> Security Class Initialized
+INFO - 2026-04-21 14:25:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:25:07 --> Helper loaded: download_helper
+DEBUG - 2026-04-21 14:25:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:25:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:25:07 --> Input Class Initialized
+INFO - 2026-04-21 14:25:07 --> Language Class Initialized
+INFO - 2026-04-21 14:25:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:25:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:25:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:25:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:25:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:25:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:25:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:25:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:25:07 --> Email Class Initialized
+INFO - 2026-04-21 14:25:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:25:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:25:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:25:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:25:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:25:07 --> Controller Class Initialized
+INFO - 2026-04-21 14:25:07 --> Helper loaded: multi_language_helper
+DEBUG - 2026-04-21 14:25:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:25:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:25:07 --> Total execution time: 0.1266
+INFO - 2026-04-21 14:25:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:25:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:25:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:25:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:25:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:25:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:25:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:25:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:25:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:25:07 --> Email Class Initialized
+INFO - 2026-04-21 14:25:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:25:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:25:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:25:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:25:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:25:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:26:07 --> Config Class Initialized
+INFO - 2026-04-21 14:26:07 --> Config Class Initialized
+INFO - 2026-04-21 14:26:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:26:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:26:07 --> Config Class Initialized
+INFO - 2026-04-21 14:26:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:26:07 --> UTF-8 Support Enabled
+DEBUG - 2026-04-21 14:26:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:26:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:26:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:26:07 --> URI Class Initialized
+DEBUG - 2026-04-21 14:26:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:26:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:26:07 --> URI Class Initialized
+INFO - 2026-04-21 14:26:07 --> Router Class Initialized
+INFO - 2026-04-21 14:26:07 --> URI Class Initialized
+INFO - 2026-04-21 14:26:07 --> Router Class Initialized
+INFO - 2026-04-21 14:26:07 --> Output Class Initialized
+INFO - 2026-04-21 14:26:07 --> Router Class Initialized
+INFO - 2026-04-21 14:26:07 --> Security Class Initialized
+INFO - 2026-04-21 14:26:07 --> Output Class Initialized
+INFO - 2026-04-21 14:26:07 --> Output Class Initialized
+DEBUG - 2026-04-21 14:26:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:26:07 --> Input Class Initialized
+INFO - 2026-04-21 14:26:07 --> Language Class Initialized
+INFO - 2026-04-21 14:26:07 --> Security Class Initialized
+INFO - 2026-04-21 14:26:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:26:07 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2026-04-21 14:26:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:26:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:26:07 --> Input Class Initialized
+INFO - 2026-04-21 14:26:07 --> Input Class Initialized
+INFO - 2026-04-21 14:26:07 --> Language Class Initialized
+INFO - 2026-04-21 14:26:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:26:07 --> Language Class Initialized
+INFO - 2026-04-21 14:26:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:26:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:26:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:26:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:26:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:26:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:26:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:26:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:26:07 --> Email Class Initialized
+INFO - 2026-04-21 14:26:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:26:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:26:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:26:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:26:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:26:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:26:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:26:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:26:07 --> Email Class Initialized
+INFO - 2026-04-21 14:26:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:26:07 --> Email Class Initialized
+INFO - 2026-04-21 14:26:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:26:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:26:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:26:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:26:07 --> Total execution time: 0.0805
+INFO - 2026-04-21 14:26:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:26:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:26:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:26:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:26:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:26:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:27:07 --> Config Class Initialized
+INFO - 2026-04-21 14:27:07 --> Config Class Initialized
+INFO - 2026-04-21 14:27:07 --> Config Class Initialized
+INFO - 2026-04-21 14:27:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:27:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:27:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:27:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:27:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:27:07 --> URI Class Initialized
+DEBUG - 2026-04-21 14:27:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:27:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:27:07 --> Router Class Initialized
+DEBUG - 2026-04-21 14:27:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:27:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:27:07 --> URI Class Initialized
+INFO - 2026-04-21 14:27:07 --> URI Class Initialized
+INFO - 2026-04-21 14:27:07 --> Output Class Initialized
+INFO - 2026-04-21 14:27:07 --> Router Class Initialized
+INFO - 2026-04-21 14:27:07 --> Router Class Initialized
+INFO - 2026-04-21 14:27:07 --> Security Class Initialized
+INFO - 2026-04-21 14:27:07 --> Output Class Initialized
+INFO - 2026-04-21 14:27:07 --> Output Class Initialized
+DEBUG - 2026-04-21 14:27:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:27:07 --> Input Class Initialized
+INFO - 2026-04-21 14:27:07 --> Security Class Initialized
+INFO - 2026-04-21 14:27:07 --> Security Class Initialized
+INFO - 2026-04-21 14:27:07 --> Language Class Initialized
+DEBUG - 2026-04-21 14:27:07 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2026-04-21 14:27:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:27:07 --> Input Class Initialized
+INFO - 2026-04-21 14:27:07 --> Input Class Initialized
+INFO - 2026-04-21 14:27:07 --> Language Class Initialized
+INFO - 2026-04-21 14:27:07 --> Language Class Initialized
+INFO - 2026-04-21 14:27:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:27:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:27:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:27:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:27:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:27:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:27:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:27:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:27:07 --> Email Class Initialized
+INFO - 2026-04-21 14:27:07 --> Email Class Initialized
+INFO - 2026-04-21 14:27:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:27:07 --> Controller Class Initialized
+INFO - 2026-04-21 14:27:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:27:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:27:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:27:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:27:07 --> Total execution time: 0.0727
+DEBUG - 2026-04-21 14:27:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:27:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:27:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:27:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:27:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:27:07 --> Email Class Initialized
+INFO - 2026-04-21 14:27:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:27:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:27:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:27:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:27:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:27:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:28:07 --> Config Class Initialized
+INFO - 2026-04-21 14:28:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:28:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:28:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:28:07 --> Config Class Initialized
+INFO - 2026-04-21 14:28:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:28:07 --> URI Class Initialized
+INFO - 2026-04-21 14:28:07 --> Router Class Initialized
+DEBUG - 2026-04-21 14:28:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:28:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:28:07 --> URI Class Initialized
+INFO - 2026-04-21 14:28:07 --> Output Class Initialized
+INFO - 2026-04-21 14:28:07 --> Router Class Initialized
+INFO - 2026-04-21 14:28:07 --> Security Class Initialized
+INFO - 2026-04-21 14:28:07 --> Config Class Initialized
+INFO - 2026-04-21 14:28:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:28:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:28:07 --> Input Class Initialized
+INFO - 2026-04-21 14:28:07 --> Language Class Initialized
+DEBUG - 2026-04-21 14:28:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:28:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:28:07 --> URI Class Initialized
+INFO - 2026-04-21 14:28:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:28:07 --> Router Class Initialized
+INFO - 2026-04-21 14:28:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:28:07 --> Output Class Initialized
+INFO - 2026-04-21 14:28:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:28:07 --> Output Class Initialized
+INFO - 2026-04-21 14:28:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:28:07 --> Security Class Initialized
+INFO - 2026-04-21 14:28:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: validation_helper
+DEBUG - 2026-04-21 14:28:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:28:07 --> Input Class Initialized
+INFO - 2026-04-21 14:28:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:28:07 --> Language Class Initialized
+INFO - 2026-04-21 14:28:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:28:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:28:07 --> Input Class Initialized
+INFO - 2026-04-21 14:28:07 --> Language Class Initialized
+INFO - 2026-04-21 14:28:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:28:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:28:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:28:07 --> Email Class Initialized
+INFO - 2026-04-21 14:28:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:28:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:28:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:28:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:28:07 --> Controller Class Initialized
+INFO - 2026-04-21 14:28:07 --> Helper loaded: directory_helper
+DEBUG - 2026-04-21 14:28:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:28:07 --> Final output sent to browser
+INFO - 2026-04-21 14:28:07 --> Helper loaded: url_helper
+DEBUG - 2026-04-21 14:28:07 --> Total execution time: 0.0740
+INFO - 2026-04-21 14:28:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:28:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:28:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:28:07 --> Email Class Initialized
+INFO - 2026-04-21 14:28:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:28:07 --> Email Class Initialized
+INFO - 2026-04-21 14:28:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:28:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:28:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:28:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:28:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:28:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:28:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:28:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:28:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:28:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:28:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:28:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:29:07 --> Config Class Initialized
+INFO - 2026-04-21 14:29:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:29:07 --> Config Class Initialized
+INFO - 2026-04-21 14:29:07 --> Hooks Class Initialized
+INFO - 2026-04-21 14:29:07 --> Config Class Initialized
+INFO - 2026-04-21 14:29:07 --> Hooks Class Initialized
+DEBUG - 2026-04-21 14:29:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:29:07 --> Utf8 Class Initialized
+DEBUG - 2026-04-21 14:29:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:29:07 --> URI Class Initialized
+INFO - 2026-04-21 14:29:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:29:07 --> URI Class Initialized
+INFO - 2026-04-21 14:29:07 --> Router Class Initialized
+DEBUG - 2026-04-21 14:29:07 --> UTF-8 Support Enabled
+INFO - 2026-04-21 14:29:07 --> Router Class Initialized
+INFO - 2026-04-21 14:29:07 --> Utf8 Class Initialized
+INFO - 2026-04-21 14:29:07 --> Output Class Initialized
+INFO - 2026-04-21 14:29:07 --> URI Class Initialized
+INFO - 2026-04-21 14:29:07 --> Security Class Initialized
+INFO - 2026-04-21 14:29:07 --> Output Class Initialized
+INFO - 2026-04-21 14:29:07 --> Router Class Initialized
+DEBUG - 2026-04-21 14:29:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:29:07 --> Input Class Initialized
+INFO - 2026-04-21 14:29:07 --> Language Class Initialized
+INFO - 2026-04-21 14:29:07 --> Security Class Initialized
+INFO - 2026-04-21 14:29:07 --> Output Class Initialized
+INFO - 2026-04-21 14:29:07 --> Security Class Initialized
+DEBUG - 2026-04-21 14:29:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:29:07 --> Input Class Initialized
+INFO - 2026-04-21 14:29:07 --> Loader Class Initialized
+DEBUG - 2026-04-21 14:29:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-04-21 14:29:07 --> Language Class Initialized
+INFO - 2026-04-21 14:29:07 --> Input Class Initialized
+INFO - 2026-04-21 14:29:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:29:07 --> Language Class Initialized
+INFO - 2026-04-21 14:29:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:29:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:29:07 --> Loader Class Initialized
+INFO - 2026-04-21 14:29:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: url_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: file_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: form_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: security_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: string_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: inflector_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: directory_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: download_helper
+INFO - 2026-04-21 14:29:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:29:07 --> Helper loaded: multi_language_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: validation_helper
+INFO - 2026-04-21 14:29:07 --> Helper loaded: pagination_helper
+INFO - 2026-04-21 14:29:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:29:07 --> Email Class Initialized
+INFO - 2026-04-21 14:29:07 --> Database Driver Class Initialized
+INFO - 2026-04-21 14:29:07 --> Email Class Initialized
+INFO - 2026-04-21 14:29:07 --> Email Class Initialized
+INFO - 2026-04-21 14:29:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:29:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:29:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:29:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:29:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:29:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:29:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:29:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:29:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:29:07 --> Model "Communication_model" initialized
+DEBUG - 2026-04-21 14:29:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:29:07 --> Model "Crud_model" initialized
+INFO - 2026-04-21 14:29:07 --> Session: Class initialized using 'database' driver.
+INFO - 2026-04-21 14:29:07 --> Controller Class Initialized
+DEBUG - 2026-04-21 14:29:07 --> Session class already loaded. Second attempt ignored.
+INFO - 2026-04-21 14:29:07 --> Final output sent to browser
+DEBUG - 2026-04-21 14:29:07 --> Total execution time: 0.1083
